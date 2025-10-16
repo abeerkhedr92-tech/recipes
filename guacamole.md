@@ -2,6 +2,6 @@
 #Ingredients 
 #Insructions
 * avocado 
-* lemon 
+* lime 
 * salt
 ##Instructions 
